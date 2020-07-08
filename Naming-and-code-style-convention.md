@@ -1,4 +1,4 @@
-# Naming convention
+# Naming
 
 **Branches:** `[jira id]-[shorttitle]`
 
