@@ -4,7 +4,7 @@
 
 _dpoc-217-basepage_
 
-**Pages Class Name:** "Page"`[Name]`
+**Pages Class Title:** `[Title]`"Page"
 
 _BasePage_
 
