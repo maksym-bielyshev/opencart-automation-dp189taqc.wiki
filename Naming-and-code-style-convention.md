@@ -29,6 +29,8 @@ Type Hints: [PEP 484](https://www.python.org/dev/peps/pep-0484/)
 
 ![a](https://i.paste.pics/0b025b75c388753b32cdb4a1734ab943.png?trs=6b38c975218c5fbdb15e276091c5a9e3131aa15a61fde3867f81ea2458f768f3)
 
+One style for locators (import By and create tuple with (By.`[selector type]`, "location"))
+
 # Documentation
 * Outer Quotes: 'single'
 * Inner Quotes: "double"
