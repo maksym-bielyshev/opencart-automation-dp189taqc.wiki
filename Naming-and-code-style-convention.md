@@ -4,6 +4,8 @@
 
 _dpoc-217-basepage_
 
+**Pages Class Name:** "Page"`[Name]`
+
 **Locators:** `"Locator"[LocatorTitle]` or `"Locators"[LocatorsTitle]`
 
 _LocatorYourStoreLink_
@@ -22,3 +24,9 @@ Maximum Line Length: 120
 Documentation: "[pydocstyle](https://pypi.org/project/pydocstyle/)" package
 
 Type Hints: [PEP 484](https://www.python.org/dev/peps/pep-0484/)
+
+# Documentation
+* Outer Quotes: 'single'
+* Inner Quotes: "double"
+
+_'string "string" string'_
