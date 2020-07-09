@@ -27,6 +27,13 @@ Documentation: "[pydocstyle](https://pypi.org/project/pydocstyle/)" package
 
 Type Hints: [PEP 484](https://www.python.org/dev/peps/pep-0484/)
 
+"init" for classes must contain instances of components
+
+Page class template:
+`class NamePage: def __init__(self, driver): self._driver = driver self.name"component" = _instance of the component class_ _web elements which used in several methods_`
+
+![a](https://paste.pics/0b025b75c388753b32cdb4a1734ab943)
+
 # Documentation
 * Outer Quotes: 'single'
 * Inner Quotes: "double"
