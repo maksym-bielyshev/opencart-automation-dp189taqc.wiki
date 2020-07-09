@@ -27,8 +27,6 @@ Documentation: "[pydocstyle](https://pypi.org/project/pydocstyle/)" package
 
 Type Hints: [PEP 484](https://www.python.org/dev/peps/pep-0484/)
 
-"init" for classes must contain instances of components
-
 ![a](https://i.paste.pics/0b025b75c388753b32cdb4a1734ab943.png?trs=6b38c975218c5fbdb15e276091c5a9e3131aa15a61fde3867f81ea2458f768f3)
 
 # Documentation
