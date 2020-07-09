@@ -31,6 +31,12 @@ Type Hints: [PEP 484](https://www.python.org/dev/peps/pep-0484/)
 
 One style for locators (import By and create tuple with (By.`[selector type]`, "location"))
 
+_NAVBAR = (By.CLASS_NAME, 'list-inline')_
+
+Sort locators by priority: id, name, class name, short XPath, css, long xpath.
+
+Methods return None or new page instance.
+
 # Documentation
 * Outer Quotes: 'single'
 * Inner Quotes: "double"
