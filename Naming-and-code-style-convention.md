@@ -6,6 +6,8 @@ _dpoc-217-basepage_
 
 **Pages Class Name:** "Page"`[Name]`
 
+_BasePage_
+
 **Locators:** `"Locator"[LocatorTitle]` or `"Locators"[LocatorsTitle]`
 
 _LocatorYourStoreLink_
