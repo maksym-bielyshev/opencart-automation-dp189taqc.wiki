@@ -43,7 +43,7 @@ One style for locators (import By and create tuple with (By.`[selector type]`, '
 
 _NAVBAR = (By.CLASS_NAME, 'list-inline')_
 
-Sort locators by priority: id, name, class name, short XPath, css, long xpath.
+Sort locators by priority: id, name, class name, short XPath, CSS, long XPath.
 
 Methods return None or new page instance.
 
