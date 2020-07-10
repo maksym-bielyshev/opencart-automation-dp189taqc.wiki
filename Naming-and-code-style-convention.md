@@ -32,6 +32,8 @@ Type Hints: [PEP 484](https://www.python.org/dev/peps/pep-0484/)
 
 Page class template:
 ```python
+# Page class template
+
 class NamePage:
     def __init__(self, driver):
         self._driver = driver
@@ -40,10 +42,10 @@ class NamePage:
 ```
 
 One style for locators (import By and create tuple with (By.`[selector type]`, '`location`'))
-
-_NAVBAR = (By.CLASS_NAME, 'list-inline')_
-
-Sort locators by priority: id, name, class name, short XPath, CSS, long XPath.
+```python3
+NAVBAR = (By.CLASS_NAME, 'list-inline')
+```
+Sort locators in a class by priority: id, name, class name, short XPath, CSS, long XPath.
 
 Methods return None or new page instance.
 
