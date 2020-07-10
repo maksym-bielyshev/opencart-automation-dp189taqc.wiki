@@ -22,7 +22,7 @@ _SearchAreaComponent_
 Common: [PEP 8](https://www.python.org/dev/peps/pep-0008/)
 
 PyPI packages for code/documentation style:
-* [flake8](https://www.python.org/dev/peps/pep-0008/)
+* [flake8](https://pypi.org/project/flake8/)
 * [pylint](https://pypi.org/project/pylint/)
 * [pydocstyle](https://pypi.org/project/pydocstyle/)
 
