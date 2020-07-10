@@ -21,9 +21,12 @@ _SearchAreaComponent_
 # Code style
 Common: [PEP 8](https://www.python.org/dev/peps/pep-0008/)
 
-Maximum Line Length: 120
+PyPI packages for code/documentation style:
+* [flake8](https://www.python.org/dev/peps/pep-0008/)
+* [pylint](https://pypi.org/project/pylint/)
+* [pydocstyle](https://pypi.org/project/pydocstyle/)
 
-Documentation: "[pydocstyle](https://pypi.org/project/pydocstyle/)" package
+Maximum Line Length: 120
 
 Type Hints: [PEP 484](https://www.python.org/dev/peps/pep-0484/)
 
