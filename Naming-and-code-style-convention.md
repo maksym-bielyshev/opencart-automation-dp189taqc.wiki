@@ -30,7 +30,6 @@ Maximum Line Length: 120
 
 Type Hints: [PEP 484](https://www.python.org/dev/peps/pep-0484/)
 
-Page class template:
 ```python
 # Page class template
 
