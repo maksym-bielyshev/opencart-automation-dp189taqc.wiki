@@ -34,7 +34,7 @@ Type Hints: [PEP 484](https://www.python.org/dev/peps/pep-0484/)
 # Page class template
 
 class NamePage:
-    def __init__(self, driver):
+    def __init__(self, driver: Remote) -> None:
         self._driver = driver
         self.name"component" = [instance of the component class]
         [web elements which used in several methods]
