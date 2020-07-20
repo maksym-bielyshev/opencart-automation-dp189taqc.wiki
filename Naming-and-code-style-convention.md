@@ -46,7 +46,8 @@ NAVBAR = (By.CLASS_NAME, 'list-inline')
 ```
 Sort locators in a class by priority: id, name, class name, short XPath, CSS, long XPath.
 
-Methods return None or new page instance.
+Page methods return None or new page instance.
+Component methods return None.
 
 # Documentation
 * Outer Quotes: 'single'
