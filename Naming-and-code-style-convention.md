@@ -44,7 +44,11 @@ One style for locators (import By and create tuple with (By.`[selector type]`, '
 ```python3
 NAVBAR = (By.CLASS_NAME, 'list-inline')
 ```
-Sort locators in a class by priority: id, name, class name, short XPath, CSS, long XPath.
+Sort locators in a class by priority: 
+* id;
+* name; 
+* class name;
+* which path is shorter: XPath or CSS.
 
 Page methods return None or new page instance.
 Component methods should not return page classes.
