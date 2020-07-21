@@ -1,7 +1,7 @@
 # Naming
 
-* page modules: `[title]`_"page".py
-* test modules: test_ftc_`[title]`_"page".py
+* page modules: `[title]`_page.py
+* test modules: test_ftc_`[title]`_page.py
 
 **Branches:** `[jira id]-[shorttitle]`
 
