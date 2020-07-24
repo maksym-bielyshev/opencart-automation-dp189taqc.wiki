@@ -3,9 +3,9 @@
 * page modules: `[title]`_page.py
 * test modules: test_ftc_`[title]`_page.py
 
-**Branches:** `[jira id]-[shorttitle]`
+**Branches:** `[jira id]-[shorttitle]` or `[jira id]-[short-title]`
 
-_dpoc-217-basepage_
+_dpoc-217-basepage_, _dpoc-217-base-page_
 
 **Pages Class Title:** `[Title]`"Page"
 
